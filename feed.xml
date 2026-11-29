@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Les Bonheurs</title>
+    <link>https://open.spotify.com/show/24VXTs8LR5vYN34F0d8rqN</link>
+    <atom:link href="https://de0la0cruz.github.io/les-bonheurs-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Les Bonheurs — daily essays on Neopostmodernism by Edgar de la Cruz, from the AGNG writings. Essays in English, French, and Spanish (Dominican Republic), narrated by Chaucer and Charming Bouquet.</description>
+    <language>en</language>
+    <copyright>© 2026 Edgar de la Cruz</copyright>
+    <lastBuildDate>Sun, 29 Nov 2026 19:34:20 +0000</lastBuildDate>
+    <itunes:author>Francois Demoiselle AGNG</itunes:author>
+    <itunes:owner>
+      <itunes:name>Edgar de la Cruz</itunes:name>
+      <itunes:email>edgar.delacruz9@icloud.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Society &amp; Culture">
+      <itunes:category text="Philosophy"/>
+    </itunes:category>
+    <itunes:image href="https://de0la0cruz.github.io/les-bonheurs-feed/cover.jpg"/>
+    <image>
+      <url>https://de0la0cruz.github.io/les-bonheurs-feed/cover.jpg</url>
+      <title>Les Bonheurs</title>
+      <link>https://open.spotify.com/show/24VXTs8LR5vYN34F0d8rqN</link>
+    </image>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <item>
+      <title>Essay 11 — Fathers of the Church: Goodness That Enables Life Without Appropriating It</title>
+      <description>Eleventh essay of Les Bonheurs, Edgar de la Cruz's Neopostmodernism series: rotation unit 10 of 23, the Fathers of the Church, in tragedy register. Opening from positive goodness — enabling a worthwhile life without appropriating the life enabled — it reads the early Fathers against AntiGod NotGod (AG:NG): custody, the three registers, the recursive cycle, the Fifth kept empty, and Gianni Vattimo's weak theology in practice. From Edgar's writings and the AGNG corpus only, nothing invented.</description>
+      <itunes:summary>Eleventh essay of Les Bonheurs, Edgar de la Cruz's Neopostmodernism series: rotation unit 10 of 23, the Fathers of the Church, in tragedy register. Opening from positive goodness — enabling a worthwhile life without appropriating the life enabled — it reads the early Fathers against AntiGod NotGod (AG:NG): custody, the three registers, the recursive cycle, the Fifth kept empty, and Gianni Vattimo's weak theology in practice. From Edgar's writings and the AGNG corpus only, nothing invented.</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 19:30:12 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/763140893543469/b9cb5380-7537-48ac-a2f8-ea20521be427/ep-03d24e76-c9ac-410d-87ec-8f6e4a57b8a1.mp3" length="7606398" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-03d24e76-c9ac-410d-87ec-8f6e4a57b8a1</guid>
+      <itunes:duration>15:48</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Essai 10 — La scolastique : la réalité est une, la perception en est une autre</title>
+      <description>Dixième essai de Les Bonheurs, la série de Néopostmodernisme d'Edgar de la Cruz : unité neuf de la roue de vingt-trois, la scolastique, en registre de tragicomédie, le sommet de l'arc. Ouvert depuis la voix première d'Edgar — la réalité est une, la perception en est une autre — il lit l'art médiéval de la distinction contre AntiGod NotGod (AG:NG) : la garde, les trois registres, le cycle récursif, le Cinquième gardé vide, et la théologie faible de Gianni Vattimo en pratique. Depuis les écrits d'Edgar et le corpus AGNG uniquement, rien d'inventé.</description>
+      <itunes:summary>Dixième essai de Les Bonheurs, la série de Néopostmodernisme d'Edgar de la Cruz : unité neuf de la roue de vingt-trois, la scolastique, en registre de tragicomédie, le sommet de l'arc. Ouvert depuis la voix première d'Edgar — la réalité est une, la perception en est une autre — il lit l'art médiéval de la distinction contre AntiGod NotGod (AG:NG) : la garde, les trois registres, le cycle récursif, le Cinquième gardé vide, et la théologie faible de Gianni Vattimo en pratique. Depuis les écrits d'Edgar et le corpus AGNG uniquement, rien d'inventé.</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 18:37:30 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/763140893543469/b9cb5380-7537-48ac-a2f8-ea20521be427/ep-d49d0333-b6b4-4730-866c-1a3270dd0f25.mp3" length="5813694" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-d49d0333-b6b4-4730-866c-1a3270dd0f25</guid>
+      <itunes:duration>12:04</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Ensayo 9 — El Renacimiento: la bondad que habilita la vida sin apropiársela</title>
+      <description>Essay 9 of Les Bonheurs by Edgar de la Cruz: the Renaissance, rotation unit 8 of 23, tragedy register. Positive goodness — enabling a worthwhile life without appropriating the life enabled — as the measure of rebirth, from Edgar's AGNG corpus only.</description>
+      <itunes:summary>Essay 9 of Les Bonheurs by Edgar de la Cruz: the Renaissance, rotation unit 8 of 23, tragedy register. Positive goodness — enabling a worthwhile life without appropriating the life enabled — as the measure of rebirth, from Edgar's AGNG corpus only.</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 17:02:31 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/763140893543469/b9cb5380-7537-48ac-a2f8-ea20521be427/ep-809cfaea-7ab8-431d-963f-ff8d7c4a70ee.mp3" length="6791550" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-809cfaea-7ab8-431d-963f-ff8d7c4a70ee</guid>
+      <itunes:duration>14:06</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Essai 8 — La déconstruction : une instruction sans référent est une invention</title>
+      <description>Huitième essai de Les Bonheurs, la série de Néopostmodernisme d'Edgar de la Cruz : unité sept de la roue de vingt-trois, la déconstruction, en registre de tragédie. Ouvert depuis le Cinquième, le vide protégé, il lit la déconstruction contre AntiGod NotGod (AG:NG) : AntiGod destitue la souveraineté non méritée des mots, NotGod empêche le signe de remplacer la source vivante, la garde fixe l'office du lecteur, et la théologie faible de Gianni Vattimo se pratique comme descente du trône. Depuis les écrits d'Edgar et le corpus AGNG uniquement, rien d'inventé.</description>
+      <itunes:summary>Huitième essai de Les Bonheurs, la série de Néopostmodernisme d'Edgar de la Cruz : unité sept de la roue de vingt-trois, la déconstruction, en registre de tragédie. Ouvert depuis le Cinquième, le vide protégé, il lit la déconstruction contre AntiGod NotGod (AG:NG) : AntiGod destitue la souveraineté non méritée des mots, NotGod empêche le signe de remplacer la source vivante, la garde fixe l'office du lecteur, et la théologie faible de Gianni Vattimo se pratique comme descente du trône. Depuis les écrits d'Edgar et le corpus AGNG uniquement, rien d'inventé.</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 15:34:04 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/763140893543469/b9cb5380-7537-48ac-a2f8-ea20521be427/ep-f969af5b-2e90-46ac-80aa-998c7e6c709a.mp3" length="6935742" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-f969af5b-2e90-46ac-80aa-998c7e6c709a</guid>
+      <itunes:duration>14:24</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Essay 7 — Postmodernism: Not a Lie, but a Myth</title>
+      <description>Seventh essay of Les Bonheurs, Edgar de la Cruz's Neopostmodernism series: rotation unit 6 of 23, postmodernism, in tragedy register. Opening from the Fifth, the protected void, it reads Edgar's own line — a preemptive nihilism, that is, postmodern pluralism; not a lie, but a myth — against AntiGod NotGod (AG:NG): custody, the three registers, the recursive cycle, positive goodness, and Gianni Vattimo's weak theology in practice. From Edgar's writings and the AGNG corpus only, nothing invented.</description>
+      <itunes:summary>Seventh essay of Les Bonheurs, Edgar de la Cruz's Neopostmodernism series: rotation unit 6 of 23, postmodernism, in tragedy register. Opening from the Fifth, the protected void, it reads Edgar's own line — a preemptive nihilism, that is, postmodern pluralism; not a lie, but a myth — against AntiGod NotGod (AG:NG): custody, the three registers, the recursive cycle, positive goodness, and Gianni Vattimo's weak theology in practice. From Edgar's writings and the AGNG corpus only, nothing invented.</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 15:02:45 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/763140893543469/b9cb5380-7537-48ac-a2f8-ea20521be427/ep-93da78d5-df8e-46b6-b697-e755832654a9.mp3" length="7087806" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-93da78d5-df8e-46b6-b697-e755832654a9</guid>
+      <itunes:duration>14:43</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Ensayo 6 — El existencialismo: nadie puede vivir tu vida por ti</title>
+      <description>Sexto ensayo de Les Bonheurs, la serie de Neopostmodernismo de Edgar de la Cruz: unidad cinco de la rueda de veintitrés, el existencialismo, en registro de comedia. Un hombre espera que su esencia llegue por correo; AntiGod destituye la oficina imaginaria que decidió quién es sin ganarse ese derecho, NotGod impide que el expediente reemplace a la persona viva, la custodia devuelve a cada uno la jurisdicción sobre su propia vida, y la teología débil de Gianni Vattimo se practica como renuncia al trono de las respuestas finales. Desde el corpus AntiGod NotGod (AG:NG), sin inventar nada.</description>
+      <itunes:summary>Sexto ensayo de Les Bonheurs, la serie de Neopostmodernismo de Edgar de la Cruz: unidad cinco de la rueda de veintitrés, el existencialismo, en registro de comedia. Un hombre espera que su esencia llegue por correo; AntiGod destituye la oficina imaginaria que decidió quién es sin ganarse ese derecho, NotGod impide que el expediente reemplace a la persona viva, la custodia devuelve a cada uno la jurisdicción sobre su propia vida, y la teología débil de Gianni Vattimo se practica como renuncia al trono de las respuestas finales. Desde el corpus AntiGod NotGod (AG:NG), sin inventar nada.</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 14:33:56 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/763140893543469/b9cb5380-7537-48ac-a2f8-ea20521be427/ep-693f95d0-3ec5-4b7e-b61e-21504a447953.mp3" length="6307902" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-693f95d0-3ec5-4b7e-b61e-21504a447953</guid>
+      <itunes:duration>13:06</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Essay 5 — Weak Faith: The Throne Given Away</title>
+      <description>Fifth essay of Les Bonheurs, Edgar de la Cruz's Neopostmodernism series: unit four of the wheel of twenty-three, weak faith and weak theology in the lineage of Gianni Vattimo, in comedy register. A king gives away his throne; AntiGod vacates unearned sovereignty, NotGod refuses to crown the portrait, the Fifth stays an empty protected seat, and charity remains. From the AntiGod NotGod corpus (AG:NG), nothing invented.</description>
+      <itunes:summary>Fifth essay of Les Bonheurs, Edgar de la Cruz's Neopostmodernism series: unit four of the wheel of twenty-three, weak faith and weak theology in the lineage of Gianni Vattimo, in comedy register. A king gives away his throne; AntiGod vacates unearned sovereignty, NotGod refuses to crown the portrait, the Fifth stays an empty protected seat, and charity remains. From the AntiGod NotGod corpus (AG:NG), nothing invented.</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 14:02:50 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/763140893543469/b9cb5380-7537-48ac-a2f8-ea20521be427/ep-53fcc77b-186c-47c7-9115-9d23f9a4fcde.mp3" length="6097854" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-53fcc77b-186c-47c7-9115-9d23f9a4fcde</guid>
+      <itunes:duration>12:39</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Essai 4 — Le polythéisme : le plus grand mensonge</title>
+      <description>Quatrième essai de Les Bonheurs, la série de Néopostmodernisme d'Edgar de la Cruz : unité trois de la roue de vingt-trois, le polythéisme comme le plus grand mensonge, en registre de comédie. Des trônes, des dominations et des puissances nous ne savons rien : seul l'agnosticisme est autorisé. AntiGod destitue les souverainetés multipliées sans titre, NotGod empêche les signes de remplacer la source vivante, le Cinquième reste vide, et la théologie faible de Gianni Vattimo se pratique comme descente du trône. Depuis le corpus AntiGod NotGod (AG:NG), sans rien inventer.</description>
+      <itunes:summary>Quatrième essai de Les Bonheurs, la série de Néopostmodernisme d'Edgar de la Cruz : unité trois de la roue de vingt-trois, le polythéisme comme le plus grand mensonge, en registre de comédie. Des trônes, des dominations et des puissances nous ne savons rien : seul l'agnosticisme est autorisé. AntiGod destitue les souverainetés multipliées sans titre, NotGod empêche les signes de remplacer la source vivante, le Cinquième reste vide, et la théologie faible de Gianni Vattimo se pratique comme descente du trône. Depuis le corpus AntiGod NotGod (AG:NG), sans rien inventer.</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 13:11:03 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/763140893543469/b9cb5380-7537-48ac-a2f8-ea20521be427/ep-c7f17846-4129-4954-940f-ca18299ccf9d.mp3" length="5174910" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-c7f17846-4129-4954-940f-ca18299ccf9d</guid>
+      <itunes:duration>10:44</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Ensayo 3 — La Trinidad: tres nombres que no deben reemplazar al Dios vivo</title>
+      <description>Tercer ensayo de Les Bonheurs, la serie de Neopostmodernismo de Edgar de la Cruz: unidad dos de la rueda de veintitrés, la Trinidad, en registro de tragedia. El Dios vivo frente a su diagrama: AntiGod destituye la soberanía no ganada sobre el misterio, NotGod impide que el nombre reemplace la fuente viva, la afirmación del Dueño de que la Bondad es Dios se sostiene como afirmación y no como prueba, el Quinto queda sin llenar, y la teología débil de Gianni Vattimo se practica como custodia de nombres. Desde el corpus AntiGod NotGod (AG:NG), sin inventar nada.</description>
+      <itunes:summary>Tercer ensayo de Les Bonheurs, la serie de Neopostmodernismo de Edgar de la Cruz: unidad dos de la rueda de veintitrés, la Trinidad, en registro de tragedia. El Dios vivo frente a su diagrama: AntiGod destituye la soberanía no ganada sobre el misterio, NotGod impide que el nombre reemplace la fuente viva, la afirmación del Dueño de que la Bondad es Dios se sostiene como afirmación y no como prueba, el Quinto queda sin llenar, y la teología débil de Gianni Vattimo se practica como custodia de nombres. Desde el corpus AntiGod NotGod (AG:NG), sin inventar nada.</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 12:30:21 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/763140893543469/b9cb5380-7537-48ac-a2f8-ea20521be427/ep-fc05ecf7-6b09-4503-8993-11bce708678b.mp3" length="5478270" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-fc05ecf7-6b09-4503-8993-11bce708678b</guid>
+      <itunes:duration>11:22</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Essai 2 — La garde : l'accès n'est pas la juridiction</title>
+      <description>Deuxième essai de la série Néopostmodernisme d'Edgar de la Cruz (Les Bonheurs) — Essai 2 sur 99, premier mouvement. La garde : l'accès n'est pas la juridiction. L'administration disciplinée de son accès réel et de sa responsabilité, la trace qui répond, les quatre inachèvements, la bonté sans appropriation, la théologie faible de Gianni Vattimo mise en pratique, et la définition de la chance d'Edgar lui-même. D'après les textes du corpus AntiGod NotGod (AG:NG), sans rien inventer.</description>
+      <itunes:summary>Deuxième essai de la série Néopostmodernisme d'Edgar de la Cruz (Les Bonheurs) — Essai 2 sur 99, premier mouvement. La garde : l'accès n'est pas la juridiction. L'administration disciplinée de son accès réel et de sa responsabilité, la trace qui répond, les quatre inachèvements, la bonté sans appropriation, la théologie faible de Gianni Vattimo mise en pratique, et la définition de la chance d'Edgar lui-même. D'après les textes du corpus AntiGod NotGod (AG:NG), sans rien inventer.</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 11:34:23 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/763140893543469/b9cb5380-7537-48ac-a2f8-ea20521be427/ep-8ebfb935-24e8-4823-9551-8b624b3fd2bc.mp3" length="5620734" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-8ebfb935-24e8-4823-9551-8b624b3fd2bc</guid>
+      <itunes:duration>11:40</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Essay 1 — What Appears Must Not Replace What Lives</title>
+      <description>The opening essay of Neopostmodernism, the philosophy of Edgar de la Cruz — redone as Essay 1 of ninety-nine, the first of three movements of thirty-three. A tragedy: the living thing quietly replaced by its own appearance. The corpus name AntiGod NotGod and its two disciplines, the governing principle that what appears must not replace what lives, the distinction between the appearance of meaning and the entitlement to act, and the three registers — para-real, mixed, and real. Drawn strictly from Edgar's archive.</description>
+      <itunes:summary>The opening essay of Neopostmodernism, the philosophy of Edgar de la Cruz — redone as Essay 1 of ninety-nine, the first of three movements of thirty-three. A tragedy: the living thing quietly replaced by its own appearance. The corpus name AntiGod NotGod and its two disciplines, the governing principle that what appears must not replace what lives, the distinction between the appearance of meaning and the entitlement to act, and the three registers — para-real, mixed, and real. Drawn strictly from Edgar's archive.</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 00:07:47 +0000</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/763140893543469/b9cb5380-7537-48ac-a2f8-ea20521be427/ep-f6abce5e-54e6-4868-bdcf-259ec39e5b7b.mp3" length="6128766" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-f6abce5e-54e6-4868-bdcf-259ec39e5b7b</guid>
+      <itunes:duration>12:43</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
